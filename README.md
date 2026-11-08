@@ -1,6 +1,7 @@
 # regr-eval
 
 [![PyPI version](https://img.shields.io/pypi/v/regreval.svg)](https://pypi.org/project/regreval/)
+[![Julia version](https://img.shields.io/github/v/tag/jyou2025/regr-eval?filter=RegrEval-v%2A&label=Julia)](https://github.com/JuliaRegistries/General/tree/master/R/RegrEval)
 
 A lightweight toolkit for evaluating regression model predictions, developed
 for animal science modelers.
